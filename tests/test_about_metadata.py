@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).parents[1]
-REPOSITORY = "https://github.com/Linxira-OS/linxira-hardware-driver-manager"
+REPOSITORY = "https://github.com/Linxira/linxira-hardware-driver-manager"
 
 
 class AboutMetadataTests(unittest.TestCase):

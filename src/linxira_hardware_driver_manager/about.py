@@ -5,7 +5,7 @@ from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QVBoxLayout, QW
 APP_NAME = "Linxira Hardware and Driver Manager"
 APP_VERSION = "0.4.2"
 HOMEPAGE_URL = "https://linxira.github.io/"
-REPOSITORY_URL = "https://github.com/Linxira-OS/linxira-hardware-driver-manager"
+REPOSITORY_URL = "https://github.com/Linxira/linxira-hardware-driver-manager"
 ISSUES_URL = f"{REPOSITORY_URL}/issues"
 DOCUMENTATION_URL = "https://linxira.github.io/linxira-wiki/"
 
